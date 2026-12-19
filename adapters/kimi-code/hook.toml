@@ -1,0 +1,5 @@
+# Append this block to ~/.kimi-code/config.toml.
+[[hooks]]
+event = "UserPromptSubmit"
+command = "python3 ~/.kimi-code/hooks/session_decision_map.py"
+timeout = 5
